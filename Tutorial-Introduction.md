@@ -13,7 +13,7 @@
   * The **difference** of two objects contains the result of subtracting the second from the first.
 
 ```openscad
-$vpr = [55, 360*$t, 360*$t];
+$vpr = [55, 0, 360*$t];
 $vpd = 350;
    difference() { 
     intersection() {
